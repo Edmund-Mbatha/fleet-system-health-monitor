@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project Data, Staging & Analytics Artifacts
+data/
+staging/
+gold/
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
